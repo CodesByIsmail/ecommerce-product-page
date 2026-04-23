@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Frontend Mentor | E-commerce product page</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="nav__bar">
+        <div class="left__navbar">
+          <img
+            class="icons"
+            id="open__menu"
+            src="/images/icon-menu.svg"
+            width="23"
+            height="20"
+            alt=""
+          />
+
+          <img
+            src="/images/logo.svg"
+            width="150"
+            height="22"
+            class="logo"
+            alt=""
+          />
+
+          <!-- Desktop menu - hidden on mobile, shown on desktop -->
+          <div class="desktop__menu">
+            <a href="" class="menu__links">Collections</a>
+            <a href="" class="menu__links">Men</a>
+            <a href="" class="menu__links">Women</a>
+            <a href="" class="menu__links">About</a>
+            <a href="" class="menu__links">Contact</a>
+          </div>
+
+          <div class="overlay hidden">
+            <div class="menu">
+              <img
+                class="icons"
+                id="close__menu"
+                src="/images/icon-close.svg"
+                alt=""
+              />
+
+              <div class="menu__list">
+                <a href="" class="menu__links">Collections</a>
+                <a href="" class="menu__links">Men</a>
+                <a href="" class="menu__links">Women</a>
+                <a href="" class="menu__links">About</a>
+                <a href="" class="menu__links">Contact</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="right__navbar">
+          <div class="cart__icon__div">
+            <img id="cart__icon" src="/images/icon-cart.svg" alt="" />
+            <span class="cart__icon__num hidden">0</span>
+          </div>
+          <img src="/images/image-avatar.png" class="avatar" alt="" />
+        </div>
+      </div>
+    </nav>
+
+    <p class="alert__text hidden">Product added to Cart!</p>
+
+    <div class="cart__basket hidden">
+      <div class="cart__basket__heading">
+        <h3>Cart</h3>
+      </div>
+      <div class="cart__basket__info">
+        <p>Your cart is empty</p>
+      </div>
+    </div>
+
+    <!-- <section class="empty__basket">
+            <div class="cart__heading">
+                <h3>Cart</h3>
+            </div>
+            <div class="basket__region">
+                <p class="empty__cart">Your cart is empty</p>
+            </div>
+        </section> -->
+
+    <div class="product__section">
+      <div class="products">
+        <img class="product__img" src="/images/image-product-1.jpg" alt="" />
+
+        <div class="progress__icons">
+          <img
+            class="progress__icon next__icon icons"
+            src="/images/icon-next.svg"
+            alt=""
+          />
+          <img
+            class="progress__icon prev__icon icons"
+            src="/images/icon-previous.svg"
+            alt=""
+          />
+        </div>
+
+        <div class="product__thumbnails">
+          <img
+            class="thumbnail"
+            data-id="pro1"
+            src="images\image-product-1-thumbnail.jpg"
+            alt=""
+          />
+          <img
+            class="thumbnail"
+            data-id="pro2"
+            src="images\image-product-2-thumbnail.jpg"
+            alt=""
+          />
+          <img
+            class="thumbnail"
+            data-id="pro3"
+            src="images\image-product-3-thumbnail.jpg"
+            alt=""
+          />
+          <img
+            class="thumbnail"
+            data-id="pro4"
+            src="images\image-product-4-thumbnail.jpg"
+            alt=""
+          />
+        </div>
+      </div>
+
+      <div class="product__info">
+        <h3>Sneaker Company</h3>
+        <h1 class="product__name">Fall Limited Edition Sneakers</h1>
+        <p>
+          These low-profile sneakers are your perfect casual wear companion.
+          Featuring a durable rubber outer sole, they’ll withstand everything
+          the weather can offer.
+        </p>
+
+        <div class="price__tag">
+          <div class="new__price">
+            <h2>$ <span class="product__price">125.00</span></h2>
+            <p class="discount">50%</p>
+          </div>
+          <p class="old__price">$250.00</p>
+        </div>
+
+        <form class="carts">
+          <div class="adjust__cart">
+            <div id="minus">
+              <img class="icons" src="/images/icon-minus.svg" alt="" />
+            </div>
+            <p class="cart__num">0</p>
+            <div id="plus">
+              <img class="icons" src="/images/icon-plus.svg" alt="" />
+            </div>
+          </div>
+
+          <button class="add__to__cart btn">
+            <img
+              src="/images/icon-cart.svg"
+              class="btn__cart"
+              alt=""
+              fill="#1d2025"
+            />
+            <p>Add to cart</p>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- LIGHTBOX GALLERY -->
+
+    <div class="lightbox__overlay ">
+      
+      <div class="products">
+        <img class="icons" id="close__menu" src="/images/icon-close-white.svg" alt="" />
+        <img class="product__img" src="/images/image-product-1.jpg" alt="" />
+
+        <div class="progress__icons">
+          <img
+            class="progress__icon next__icon icons"
+            src="/images/icon-next.svg"
+            alt=""
+          />
+          <img
+            class="progress__icon prev__icon icons"
+            src="/images/icon-previous.svg"
+            alt=""
+          />
+        </div>
+
+        <div class="product__thumbnails">
+          <img
+            class="thumbnail"
+            data-id="pro1"
+            src="images\image-product-1-thumbnail.jpg"
+            alt=""
+          />
+          <img
+            class="thumbnail"
+            data-id="pro2"
+            src="images\image-product-2-thumbnail.jpg"
+            alt=""
+          />
+          <img
+            class="thumbnail"
+            data-id="pro3"
+            src="images\image-product-3-thumbnail.jpg"
+            alt=""
+          />
+          <img
+            class="thumbnail"
+            data-id="pro4"
+            src="images\image-product-4-thumbnail.jpg"
+            alt=""
+          />
+        </div>
+      </div>
+    </div>
+
+    <!-- <section class="basket__container hidden">
+            <div class="cart__heading">
+                <h3>Cart</h3>
+            </div>
+            <div class="basket__region">
+                <div class="cart__info">
+                    <div class="sub__cart">
+                        <img
+                            class="cart__product"
+                            src="/images/image-product-1-thumbnail.jpg"
+                            alt=""
+                        />
+                        <div class="cart__product__info">
+                            <p>Fall Limited Edition Sneakers</p>
+                            <p class="cart__price">
+                                $125.00 x 3
+                                <span class="price__total">$375.00</span>
+                            </p>
+                        </div>
+                    </div>
+                    <img src="/images/icon-delete.svg" alt="" />
+                </div>
+
+                <div class="btn">
+                    <p>Checkout</p>
+                </div>
+            </div>
+        </section> -->
+    <!-- 
+        <div class="attribution">
+            Challenge by
+            <a
+                href="https://www.frontendmentor.io?ref=challenge"
+                target="_blank"
+                >Frontend Mentor</a
+            >. Coded by <a href="#">Your Name Here</a>.
+        </div> -->
+
+    <script src="script.js"></script>
+  </body>
+</html>
