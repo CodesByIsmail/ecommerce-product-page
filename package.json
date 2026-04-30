@@ -1,0 +1,20 @@
+{
+  "name": "ecommerce-product-page",
+  "version": "1.0.0",
+  "description": "This is a solution to a challenge by Frontend Mentor",
+  "homepage": "https://github.com/CodesByIsmail/ecommerce-product-page#readme",
+  "bugs": {
+    "url": "https://github.com/CodesByIsmail/ecommerce-product-page/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CodesByIsmail/ecommerce-product-page.git"
+  },
+  "license": "ISC",
+  "author": "CodesByIsmail",
+  "source": "./src/script.js",
+  "scripts": {
+    "start": "parcel",
+    "build": "parcel build index.html"
+  }
+}
